@@ -1,0 +1,11 @@
+{
+  "name": "science-lab-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Science Lab 3D - مختبر العلوم ثلاثي الأبعاد",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "appId": "com.sciencelab3d.education",
+  "appName": "Science Lab 3D",
+  "webDir": "www",
+  "backgroundColor": "#0a1424",
+  "android": { "allowMixedContent": false }
+}
